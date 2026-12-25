@@ -20,7 +20,11 @@
 
 ### About
 
-Building in Web3 — General Editor of the community journalism pilot at **Tellus Cooperative**. Previously on the editorial teams of **Polkadot Español** and **BeInCrypto**.
+- **CEO of [Vespi](https://vespi.xyz)** on Stellar.
+- **Community Lead at Tellus Cooperative / Stellar Chile**, in charge of its hub in Santiago.
+- **CMO of [HealthProof](https://www.healthproof.cl)**, a verification layer for clinical documents.
+
+Previously on the editorial teams of **Polkadot Español** and **BeInCrypto**.
 
 Teaching & research: part of the team that laid the bibliographic and methodological foundations for **Design Thinking** at UTEM's School of Computer Engineering (2023), and lecturer from 2023 to 2025. **Speaker at [KCD El Salvador 2023](https://www.credly.com/badges/ad17002a-16be-474b-ada4-d7ba0df3a0fd)**.
 
@@ -37,7 +41,8 @@ My current focus is **LUS** — a research program on how shared human–AI expe
 | **LUS** | Research program on the Between, criterion and distillation | [`docs/LUS_en.md`](https://github.com/andresanemic/lore-plugin/blob/main/docs/LUS_en.md) · [Public NotebookLM](https://notebooklm.google.com/notebook/6191db3f-3f9b-4412-b792-86a081b79450) |
 | **Lore Plugin** | Provider-neutral kit — 9 skills, human threshold (2.6.3, Dec 2026); at least 7,384 recorded clones since launch (through Dec 22), clones and not unique people | [`andresanemic/lore-plugin`](https://github.com/andresanemic/lore-plugin) · [Release 2.6.3](https://github.com/andresanemic/lore-plugin/releases/tag/v2.6.3) · [Installation](https://github.com/andresanemic/lore-plugin#installation) |
 | **Vespi** | Open infrastructure for verifiable operations: bounded authority and receipts anyone can check (kernel 0.1.8). Home of Vespi Contributions, a proposed pilot on Stellar | [`andresanemic/vespi`](https://github.com/andresanemic/vespi) · [Kernel 0.1.8 release](https://github.com/andresanemic/vespi/releases/tag/v0.1.8-kernel) |
-| **Tellus Cooperative** | General Editor — community journalism pilot (Sept 2026) | [`Tellus-Cooperative`](https://github.com/Tellus-Cooperative) · [blog](https://blog.telluscoop.com/) |
+| **Tellus Cooperative** | Community Lead — in charge of the hub in Santiago | [`Tellus-Cooperative`](https://github.com/Tellus-Cooperative) · [blog](https://blog.telluscoop.com/) |
+| **HealthProof** | CMO — a verification layer for clinical documents | [healthproof.cl](https://www.healthproof.cl) |
 | **Poems** | Personal portfolio — code by day, poetry by night | [`andresanemic/andresanemic`](https://github.com/andresanemic/andresanemic) |
 
 ---
