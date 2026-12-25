@@ -43,7 +43,6 @@ My current focus is **LUS** — a research program on how shared human–AI expe
 | **Vespi** | Open infrastructure for verifiable operations: bounded authority and receipts anyone can check (kernel 0.1.8). Home of Vespi Contributions, a proposed pilot on Stellar | [`andresanemic/vespi`](https://github.com/andresanemic/vespi) · [Kernel 0.1.8 release](https://github.com/andresanemic/vespi/releases/tag/v0.1.8-kernel) |
 | **Tellus Cooperative** | Community Lead — in charge of the hub in Santiago | [`Tellus-Cooperative`](https://github.com/Tellus-Cooperative) · [blog](https://blog.telluscoop.com/) |
 | **HealthProof** | CMO — a verification layer for clinical documents | [healthproof.cl](https://www.healthproof.cl) |
-| **Poems** | Personal portfolio — code by day, poetry by night | [`andresanemic/andresanemic`](https://github.com/andresanemic/andresanemic) |
 
 ---
 
